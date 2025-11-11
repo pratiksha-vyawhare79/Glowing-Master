@@ -1,0 +1,151 @@
+body{
+    font-family: Arial, sans-serif;
+  
+  }
+  
+  h1{
+    font-size: 35px;
+    font-weight: bold;
+    color: #333; 
+    text-align: center; 
+    padding: 10px 0; 
+    
+  }
+  h2 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #902142; 
+    text-align: center; 
+    padding: 10px 0; 
+    
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  section#skintype-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f0f0f0;
+  }
+  /* Styles for skintype-section-2 */
+  
+  #skintype-section-2 {
+    margin-top: 50px; 
+  }
+  
+  #skintype-section-2 h2 {
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  #skintype-section-2 .first{
+    background-color: #edcff8e4;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px; 
+  }
+  #skintype-section-2 .second{
+    background-color: #f7deb2;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px; 
+  }
+  #skintype-section-2 .third {
+    background-color: #eabfbf;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px; 
+  }
+  
+  #skintype-section-2 p {
+    font-weight: bold;
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  
+  #skintype-section-2 ul {
+    list-style-type:none; 
+    padding-left: 20px; 
+    text-align: center; 
+  }
+  
+  #skintype-section-2 ul li {
+    margin-bottom: 5px;
+    text-align: center; 
+  }
+  
+  
+  
+  .skin-type {
+    flex: 1 1 300px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(20, 17, 17, 0.1);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  
+  
+  .skin-type p {
+    font-weight: bold;
+    color: #333;
+    font-size: 30px;
+    margin-bottom: 5px;
+  }
+  
+  .skin-type ul {
+    list-style-position:outside;
+    list-style-type: disc;
+    padding: 0;
+  }
+  
+  .skin-type ul li {
+    margin-bottom: 5px;
+  }
+  
+  .image-container {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px 10px 0 0;
+  }
+  
+  .section-normal .image-container {
+    background-image: url('normal.jpg');
+  }
+  
+  .section-dryskin .image-container {
+    background-image: url('dry.jpg');
+  }
+  
+  .section-oilyskin .image-container {
+    background-image: url('oily.jpg');
+  }
+  
+  .section-comskin .image-container {
+    background-image: url('combination.jpg');
+  }
+  
+  
+  .text-container {
+    height: auto;
+    padding: 20px;
+    margin-top: 0%;
+  }

@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8; 
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #333; 
+    color: #fff; 
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+    margin-top: 0;
+}
+
+#hair-care {
+    display: flex;
+    align-items: center; 
+}
+
+#hair-care ul {
+    flex: 1; 
+    padding: 20px; 
+    border: 1px solid #ccc; 
+    font-size: 20px ;
+    border-radius: 5px; 
+    background-color: #89a8a6;
+    
+}
+
+#hair-care ul h2 {
+    margin-top: 0;
+    font-size: 28px; 
+    font-weight: bold; 
+    text-align: center; 
+    margin-bottom: 10px; 
+}
+
+
+#hair-care img {
+    max-width: 300px; 
+    height: auto;
+    margin-left: 20px;
+}
+
+#hair-care-tips {
+    display: flex;
+    align-items: center; /* Center vertically */
+}
+
+#hair-care-tips ul {
+    flex: 1; 
+    padding: 20px; 
+    border: 1px solid #ccc; 
+    font-size: 20px ;
+    border-radius: 5px; 
+    background-color: #e1c4eb;
+}
+
+#hair-care-tips ul h2 {
+    margin-top: 0;
+    font-size: 28px; 
+    font-weight: bold; 
+    text-align: center; 
+    margin-bottom: 10px; 
+}
+
+
+#hair-care-tips img {
+    max-width: 300px; 
+    height: auto;
+    margin-left: 20px; 
+}
+#hair-care-food {
+    display: flex;
+    align-items: center;
+}
+
+#hair-care-food ul {
+    flex: 1; 
+    padding: 20px;
+    border: 1px solid #ccc; 
+    font-size: 20px ;
+    border-radius: 5px; 
+    background-color: #89a8a6;
+    
+}
+
+#hair-care-food ul h2 {
+    margin-top: 0;
+    font-size: 28px; 
+    font-weight: bold; 
+    text-align: center; 
+    margin-bottom: 10px;
+}
+
+
+#hair-care-food img {
+    max-width: 300px; 
+    height: auto;
+    margin-left: 20px; /
+}

@@ -1,0 +1,122 @@
+header {
+    background-color: #c3d9f6;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    font-size: 24px;
+  }
+  
+  .cart {
+    margin-left: auto; 
+    display: flex;
+    align-items: center;
+  }
+  
+  .cart-option {
+    background-color: #333;
+    color: white;
+    padding: 15px 25px; 
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+  }
+  
+  .cart-option:hover {
+    background-color: #555;
+  }
+  
+  .fa {
+    margin-right: 10px; 
+    font-size: 24px; 
+  }
+/*     Shopping Cart     */
+/* Center the purchase button */
+.btn-purchase {
+    text-align: center;
+    margin: auto;
+    padding: 2%;
+    width: 50%;
+    background-color: #343a40; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+}
+
+/* Style the shopping cart section */
+#shopping-cart {
+    padding: 5% 10%;
+    background-color: #f8f9fa; 
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Style the cart total */
+.cart-total {
+    text-align: right;
+    font-size: 1.3rem;
+    margin-top: 3%;
+}
+
+/* Add an arrow up icon for scrolling to the top */
+.up-icon {
+    color: black;
+    position: fixed;
+    bottom: 20px; 
+    right: 20px; 
+    z-index: 1;
+    font-size: 2rem;
+    background-color: #343a40; 
+    color: white; 
+    border: none;
+    border-radius: 50%; 
+    padding: 10px; 
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.up-icon:hover,
+.btn-purchase:hover {
+    background-color: #212529; 
+}
+/* Add space between item price and quantity */
+.cart-item-price,
+.cart-item-quantity {
+    padding-right: 10px; 
+
+}
+/* Style the shopping cart table */
+.table-cart {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px; 
+}
+
+/* Style the table header */
+.table-cart th {
+    text-align: left;
+    padding: 10px;
+    background-color: #f8f9fa; 
+}
+
+/* Style the table rows */
+.table-cart tr {
+    border-bottom: 1px solid #dee2e6; 
+}
+/* Style the table cells */
+.table-cart td {
+    padding: 10px;
+}
+
+/* Style the total section */
+.cart-total {
+    text-align: right;
+    font-size: 1.3rem;
+    margin-top: 20px; 
+}
